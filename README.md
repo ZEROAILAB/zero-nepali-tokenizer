@@ -1,4 +1,19 @@
-# ZERO Nepali Tokenizer
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/ZEROAILAB/ZEROAILAB/main/zero-ai-lab.svg" alt="ZERO AI Lab" width="360"/>
+
+  <h1>Zero Nepali Tokenizer</h1>
+  <p><strong>Nepali-first tokenization research</strong></p>
+  <p>
+    <a href="https://github.com/ZEROAILAB"><img src="https://img.shields.io/badge/ZERO%20AI%20LAB-RESEARCH-0E7490?style=for-the-badge" alt="ZERO AI Lab"/></a>
+    <img src="https://img.shields.io/badge/category-Language%20AI-334155?style=for-the-badge" alt="Language AI"/>
+    <img src="https://img.shields.io/badge/status-experimental-64748B?style=for-the-badge" alt="experimental"/>
+  </p>
+  <p><a href="https://github.com/ZEROAILAB">Organization</a> · <a href="https://github.com/ZEROAILAB/zero-nepali-tokenizer">Repository</a></p>
+
+</div>
+
+---
 
 Developed by ZEROAILAB (https://github.com/ZEROAILAB)
 
