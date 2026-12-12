@@ -275,6 +275,15 @@ Current work focuses on:
 
 Further evaluation is required for vocabulary coverage, segmentation quality, linguistic performance, and downstream language-model applications.
 
+## Research notes and diagrams
+
+- [Tokenizer and language-model architecture](docs/architecture.md) explains the checked-in BPE and decoder-only Transformer implementations, tensor dimensions, objectives, and implementation boundaries.
+- [Training and evaluation record](docs/experiments.md) maps experiment scripts and reports to the evidence and limitations they contain.
+- [Tokenizer pipeline diagram](docs/tokenizer-pipeline.svg) shows the current Nepali v0.1 training path.
+- [Transformer diagram](docs/transformer.svg) illustrates the model implementation used by the training scripts.
+
+The diagrams describe source code and documented experiments; they are not claims about model quality.
+
 ## Dataset Attribution
 
 The v0.1 tokenizer was trained using processed Nepali Wikipedia content. Wikipedia content is subject to applicable Creative Commons licensing and attribution requirements. Licensing and redistribution obligations for the trained tokenizer artifact require separate review.
