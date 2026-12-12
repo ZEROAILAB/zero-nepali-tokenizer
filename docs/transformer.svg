@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
+  <title id="title">ZERO tokenizer repository decoder-only Transformer</title>
+  <desc id="desc">Token IDs and learned position embeddings are added, passed through twelve repeated pre-layer-normalized causal attention and GELU feed-forward blocks, normalized, and projected to vocabulary logits with weights tied to token embeddings.</desc>
+  <defs><style>.bg{fill:#0b1220}.box{fill:#111c2d;stroke:#58b7d8;stroke-width:2}.repeat{fill:#132538;stroke:#87a8c0;stroke-width:2}.t{fill:#edf4fa;font:600 19px system-ui,sans-serif}.s{fill:#afc0cf;font:15px system-ui,sans-serif}.a{stroke:#58b7d8;stroke-width:3;fill:none;marker-end:url(#arrow)}.d{stroke:#9fb2c5;stroke-width:2;fill:none;stroke-dasharray:6 5;marker-end:url(#arrow2)}</style><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#58b7d8"/></marker><marker id="arrow2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#9fb2c5"/></marker></defs>
+  <rect class="bg" width="1200" height="470" rx="22"/><text class="t" x="38" y="45">Decoder-only Transformer · source-backed configuration shown for EXP-003</text>
+  <rect class="box" x="40" y="125" width="165" height="90" rx="14"/><text class="t" x="70" y="161">Token IDs</text><text class="s" x="70" y="190">B × T</text>
+  <rect class="box" x="275" y="78" width="195" height="72" rx="14"/><text class="t" x="300" y="108">Token embedding</text><text class="s" x="337" y="132">V × 768</text>
+  <rect class="box" x="275" y="190" width="195" height="72" rx="14"/><text class="t" x="302" y="220">Position embedding</text><text class="s" x="337" y="244">1024 × 768</text>
+  <path class="a" d="M205 160h35v-46h30M240 160v66h30"/><text class="s" x="485" y="162">element-wise sum</text><path class="a" d="M470 114h35v50M470 226h35v-50h25"/>
+  <rect class="repeat" x="530" y="92" width="300" height="160" rx="18"/><text class="t" x="580" y="126">Pre-LN block × 12</text><rect class="box" x="555" y="145" width="250" height="42" rx="10"/><text class="s" x="580" y="172">LN → causal MHA → residual</text><rect class="box" x="555" y="196" width="250" height="42" rx="10"/><text class="s" x="572" y="223">LN → 3072 GELU MLP → residual</text>
+  <path class="a" d="M530 172h-20"/><rect class="box" x="885" y="126" width="130" height="90" rx="14"/><text class="t" x="913" y="162">Final LN</text><text class="s" x="925" y="190">B × T × 768</text><path class="a" d="M830 172h45"/>
+  <rect class="box" x="1050" y="126" width="120" height="90" rx="14"/><text class="t" x="1067" y="162">Logits</text><text class="s" x="1065" y="190">B × T × V</text><path class="a" d="M1015 172h35"/>
+  <path class="d" d="M360 78V57h750v58"/><text class="s" x="540" y="52">output projection shares token-embedding weights</text>
+  <text class="s" x="40" y="310">Attention: 12 heads × 64 dimensions · causal mask · learned absolute positions · GELU feed-forward network</text>
+  <text class="s" x="40" y="340">Training objective: shifted next-token cross-entropy. EXP-003 uses vocabulary 16,000 and context window 256.</text>
+  <text class="s" x="40" y="384">Schematic of checked-in code, not a scale diagram. It does not show optimizer, data preparation, or evaluation.</text>
+  <text class="s" x="40" y="425">Model report values are linked in docs/experiments.md and have not been independently reproduced here.</text>
+</svg>
