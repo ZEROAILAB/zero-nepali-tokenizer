@@ -29,5 +29,11 @@ checkpoints/
 *.pth
 *.bin
 
-# Datasets
-data/
+# Dataset payloads: keep raw/processed corpora and local downloads out of Git
+data/raw/
+data/processed/
+
+# Track the small, auditable metadata registry
+!data/registry/
+!data/registry/**
+
