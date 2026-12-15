@@ -286,3 +286,31 @@ The v0.2 tokenizer was trained using the `roneneldan/TinyStories` dataset. Revie
 Building language technology for Nepali and other underrepresented languages.
 
 https://github.com/ZEROAILAB
+
+
+## ZERO Nepali Corpus Initiative
+
+The next phase is a source-audited Nepali text collection and tokenizer release. Dataset collection and future ZERO-1B model-training mixtures are maintained as separate projects. This repository records tokenizer-training sources and their provenance; it does not claim that every public web page is licensed for training.
+
+### Dataset governance
+
+- Registry: `data/registry/datasets.csv`
+- Source evidence: `data/registry/sources.csv`
+- Rights policy: `DATASET_RIGHTS_POLICY.md`
+- Registry validator: `python data/registry/validate_registry.py`
+
+All newly discovered sources begin as `REVIEW_REQUIRED`. Do not include them in a tokenizer-training manifest until the exact source version, license, intended training rights, privacy review, and provenance evidence have been checked. A dataset's availability on the internet or on a dataset platform is not blanket permission for commercial model training or redistribution.
+
+### Export token IDs
+
+After selecting a reviewed tokenizer artifact, export its vocabulary and IDs:
+
+```bash
+python tokenizer/export_vocab.py --version zero-ne-v0.1 --tokenizer tokenizer/zero_ne_tokenizer.json --output tokenizer/releases/zero_ne_v0.1_vocab.csv
+```
+
+The CSV contains the tokenizer version, tokenizer artifact SHA-256, token ID, and token string. Token IDs are meaningful only for the exact tokenizer artifact and version that generated them. Never combine token IDs from different tokenizer versions as if they were interchangeable.
+
+### Corpus storage
+
+Raw and processed corpus files are intentionally excluded from Git by default. Keep source dumps in controlled storage and publish manifests, checksums, scripts, and documentation. Only redistribute source text when its license or written permission explicitly allows it.
