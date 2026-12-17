@@ -37,6 +37,13 @@ Every source begins as `REVIEW_REQUIRED`. Verify the exact dataset revision, lic
 | P3 | [Project Gutenberg](https://www.gutenberg.org/policy/license.html) | Long-form literature and historical text | Public-domain status varies by book and jurisdiction; check title-specific terms. |
 | P3 | [OpenHermes 2.5](https://huggingface.co/datasets/teknium/OpenHermes-2.5) | Large mixed-source instruction/chat collection | **Do not use for commercial training unless a clear license/permission is obtained.** Public download access is not a license grant; source permissions vary. |
 
+| P1 | [IRIIS Nepali Text Corpus](https://huggingface.co/datasets/IRIIS-RESEARCH/Nepali-Text-Corpus) | Major Nepali news/blog corpus; HF repository lists 10.1 GB and 6.39M+ rows | The repo metadata says MIT; README describes text gathered from news websites, blogs and other sites. Underlying publisher rights remain unverified. Also check overlap with IndicCorp, OSCAR, CC-100 and news collections. |
+| P2 | [Nepali Textbooks Corpus](https://huggingface.co/datasets/dineshkarki/nepali-textbooks-corpus) | 5,634 grade 1-12 textbook chunks across 33 subject labels, about 42.2 MB | HF metadata says Apache-2.0, but verify textbook source/rights and OCR quality; valuable domain coverage rather than volume. |
+| P2 | [Language Resources for Nepal](https://language-resources-nepal.github.io/data) | Index of Nepali monolingual, parallel, tourism, agriculture and other domain corpora | Useful discovery catalog, not a single dataset or unified license. Several ELRA/ILCI resources have specific research/non-profit restrictions; inspect each linked source separately. |
+| P2 | [Yunika Nepali-QA](https://huggingface.co/datasets/Yunika/Nepali-QA) | 266 extractive QA pairs; good for a small held-out evaluation slice | CC BY-SA 4.0; built from Belebele/FLORES-200 passages. Keep separate from pretraining and honor attribution/share-alike. |
+| P3 | [OpenSLR SLR54 Nepali ASR](https://openslr.org/54/) | About 157K speech utterances plus transcript metadata; useful for future speech/voice work | Not a 1B text pretraining corpus. CC BY-SA 4.0; speaker/audio-specific handling and attribution conditions apply. Keep audio in a separate modality pipeline. |
+| P3 | [Mozilla Common Voice 28.0 Nepali](https://mozilladatacollective.com/datasets/cmxntzxrv005s06mnkb8ycz8q) | 43.95 MB read-speech supplement, release dated Dec 14, 2026 | CC0-1.0, but do not identify speakers, clone/imitate voices, or rehost the dataset. Speech/ASR track only. |
+
 ### Recommended net-new 35 GB planning allocation
 
 | Domain | Raw intake planning target |
