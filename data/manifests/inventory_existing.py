@@ -39,7 +39,7 @@ def inspect_file(path: Path) -> dict[str, Any]:
             digest.update(chunk)
             size += len(chunk)
             if is_text:
-                newline_count += chunk.count(b"\\n")
+                newline_count += chunk.count(b"\n")
                 last_byte = chunk[-1:]
                 if decoder is not None:
                     try:
@@ -56,7 +56,7 @@ def inspect_file(path: Path) -> dict[str, Any]:
 
     line_count = None
     if is_text and utf8_valid:
-        line_count = newline_count + (1 if size and last_byte != b"\\n" else 0)
+        line_count = newline_count + (1 if size and last_byte != b"\n" else 0)
 
     return {
         "path": path.as_posix(),
@@ -102,13 +102,13 @@ def main() -> int:
             print(f"WARNING: could not read {file_path}: {exc}")
 
     output.parent.mkdir(parents=True, exist_ok=True)
-    with output.open("w", encoding="utf-8", newline="\\n") as out:
+    with output.open("w", encoding="utf-8", newline="\n") as out:
         for record in records:
-            out.write(json.dumps(record, ensure_ascii=False) + "\\n")
+            out.write(json.dumps(record, ensure_ascii=False) + "\n")
 
     total_bytes = sum(record.get("bytes", 0) for record in records)
     errors = sum("error" in record for record in records)
-    print(f"\\nFiles inventoried: {len(records)}")
+    print(f"\nFiles inventoried: {len(records)}")
     print(f"Total bytes: {total_bytes}")
     print(f"Report: {output}")
     print(f"Read errors: {errors}")
