@@ -35,7 +35,7 @@ Every source begins as `REVIEW_REQUIRED`. Verify the exact dataset revision, lic
 | P3 | [FineWeb](https://huggingface.co/datasets/HuggingFaceFW/fineweb) | Large-scale filtered English web data; useful as an English candidate | English-centric; inspect exact dataset card and terms. Avoid using it to crowd out Nepali. |
 | P3 | [Dolma](https://huggingface.co/datasets/allenai/dolma) | Research-grade mixture of web, academic, code, books and encyclopedic sources | Dataset card says English and ODC-BY. Database license does not itself clear every underlying content or privacy right. |
 | P3 | [Project Gutenberg](https://www.gutenberg.org/policy/license.html) | Long-form literature and historical text | Public-domain status varies by book and jurisdiction; check title-specific terms. |
-| P3 | [OpenHermes 2.5](https://huggingface.co/datasets/teknium/OpenHermes-2.5) | Candidate for studying assistant-style instruction formats | Mixed-source dataset; source rights and commercial use need independent review. Not a substitute for Nepali-authored dialogue. |
+| P3 | [OpenHermes 2.5](https://huggingface.co/datasets/teknium/OpenHermes-2.5) | Large mixed-source instruction/chat collection | **Do not use for commercial training unless a clear license/permission is obtained.** Public download access is not a license grant; source permissions vary. |
 
 ### Recommended net-new 35 GB planning allocation
 
@@ -58,7 +58,7 @@ These are ceilings and planning allocations, not a reason to ingest low-quality 
 Collect clean documents for next-token learning: Nepali general prose, history, geography, culture, civic knowledge, education, mathematics, science, engineering, agriculture, economy, accounting, entrepreneurship, law and public services, medicine as vetted informational text, technology, programming, AI, literature, philosophy, and carefully selected multilingual reference material.
 
 ### B. Assistant behavior and teammate personality
-Raw web text will not reliably produce a good assistant personality. Build a separate curated instruction and dialogue set covering:
+Raw web text will not reliably produce a good assistant personality. Build a separate curated instruction and dialogue set. High-priority candidates to inspect for this track are [Aya Dataset](https://huggingface.co/datasets/CohereLabs/aya_dataset) (204K human-annotated prompt-completion pairs, 65 languages, Apache 2.0) and [OpenAssistant OASST1](https://huggingface.co/datasets/OpenAssistant/oasst1) (161,443 human-generated/annotated messages across 35 languages, Apache 2.0). Confirm the Nepali/Romanized-Nepali sample counts and inspect data quality before using them; these are behavior/SFT candidates, not bulk base-pretraining corpora. [Aya Collection](https://huggingface.co/datasets/CohereLabs/aya_collection) is much larger (513M prompt/completion instances across 115 languages), but includes templated and translated examples, so filter carefully and do not mistake volume for native Nepali quality.\n\nBuild the curated set covering:
 - Nepali Devanagari, Romanized Nepali, English, and natural code-switching.
 - Single-turn and multi-turn Q&A, explanations, tutoring, summaries, planning, writing, and tool use.
 - Warmth, humor, playful roasting, friendly teasing, and self-praise as controlled styles.
