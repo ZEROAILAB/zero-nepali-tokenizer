@@ -288,7 +288,7 @@ Building language technology for Nepali and other underrepresented languages.
 https://github.com/ZEROAILAB
 
 
-## ZERO Nepali Corpus Initiative
+## Corpus Expansion Strategy\n\nRead the [ZERO Corpus Expansion Plan](CORPUS_EXPANSION_PLAN_2026-12.md) for the 1B-model token target, new-source research, 35 GB additive intake plan, dataset rights gates, non-destructive acquisition workflow, tokenizer evaluation, and bilingual investor tasting prompts. This document is a plan; candidate sources are not automatically approved for training.\n\n## ZERO Nepali Corpus Initiative
 
 The next phase is a source-audited Nepali text collection and tokenizer release. Dataset collection and future ZERO-1B model-training mixtures are maintained as separate projects. This repository records tokenizer-training sources and their provenance; it does not claim that every public web page is licensed for training.
 
