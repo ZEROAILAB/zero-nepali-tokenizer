@@ -41,11 +41,12 @@ def inspect_file(path: Path) -> dict[str, Any]:
             if is_text:
                 newline_count += chunk.count(b"\\n")
                 last_byte = chunk[-1:]
-                try:
-                    decoder.decode(chunk, final=False)
-                except UnicodeDecodeError:
-                    utf8_valid = False
-                    decoder = None
+                if decoder is not None:
+                    try:
+                        decoder.decode(chunk, final=False)
+                    except UnicodeDecodeError:
+                        utf8_valid = False
+                        decoder = None
 
     if decoder is not None:
         try:
@@ -81,8 +82,10 @@ def main() -> int:
     if not root.exists() or not root.is_dir():
         parser.error(f"root directory does not exist: {root}")
 
-    output.parent.mkdir(parents=True, exist_ok=True)
-    files = sorted(p for p in root.rglob("*") if p.is_file() and p.resolve() != output)
+    files = sorted(
+        path for path in root.rglob("*")
+        if path.is_file() and path.resolve() != output
+    )
 
     records = []
     for file_path in files:
@@ -91,19 +94,20 @@ def main() -> int:
             record["path"] = file_path.resolve().relative_to(root).as_posix()
             records.append(record)
             print(f"Inventoried {record['path']} ({record['bytes']} bytes)")
-        except (OSError, PermissionError) as exc:
+        except OSError as exc:
             records.append({
-                "path": file_path.as_posix(),
+                "path": file_path.resolve().as_posix(),
                 "error": str(exc),
             })
             print(f"WARNING: could not read {file_path}: {exc}")
 
-    with output.open("w", encoding="utf-8") as out:
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with output.open("w", encoding="utf-8", newline="\\n") as out:
         for record in records:
             out.write(json.dumps(record, ensure_ascii=False) + "\\n")
 
-    total_bytes = sum(r.get("bytes", 0) for r in records)
-    errors = sum("error" in r for r in records)
+    total_bytes = sum(record.get("bytes", 0) for record in records)
+    errors = sum("error" in record for record in records)
     print(f"\\nFiles inventoried: {len(records)}")
     print(f"Total bytes: {total_bytes}")
     print(f"Report: {output}")
