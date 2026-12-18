@@ -165,3 +165,22 @@ Never claim "35 GB of licensed training data" just because 35 GB was downloaded.
 - FineWeb: https://huggingface.co/datasets/HuggingFaceFW/fineweb
 - Project Gutenberg terms: https://www.gutenberg.org/policy/license.html
 - OpenHermes 2.5: https://huggingface.co/datasets/teknium/OpenHermes-2.5
+
+## Batch 01 acquisition update (2026-12-18)
+
+The first reproducible acquisition batch is now documented separately in [BATCH01_DOWNLOAD_GUIDE.md](BATCH01_DOWNLOAD_GUIDE.md), with an opt-in downloader at [scripts/download_expansion_batch01.py](scripts/download_expansion_batch01.py).
+
+| Source | Pinned revision | Listed dataset artifact size | Intended track |
+|---|---|---:|---|
+| [FineWeb2 Nepali `npi_Deva`](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2/tree/v2.1.1/data/npi_Deva/train) | `v2.1.1` | 6.22 GB disk; 25.13 GB UTF-8 text | Nepali base pretraining candidate |
+| [FineWeb-Edu `sample/10BT`](https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu/tree/v1.0.0/sample/10BT) | `v1.0.0` | 28.5 GB | English educational pretraining candidate |
+| [Aya Collection Nepali split](https://huggingface.co/datasets/CohereLabs/aya_collection_language_split/tree/e87b2ce6fc2f371741583b871a7517940ade7983/nepali) | `e87b2ce6fc2f371741583b871a7517940ade7983` | 1.49 GB | Nepali instruction/SFT candidate |
+
+The nominal repository artifact total is about **36.21 GB**. This is not 36.21 GB of plain-text content or training tokens: Parquet compression and text extraction change the representation. FineWeb2's published Nepali figures explicitly separate 25.13 GB UTF-8 text from 6.22 GB stored size. Measure extracted bytes and ZERO tokenizer tokens after acquisition.
+
+**Current status:** registered and documented, but not downloaded and not approved for training. The user's existing corpus has not been accessed by this workflow. Before transfer, run the read-only local inventory over the actual directory containing the existing corpus. The downloader writes to `data/raw/expansion_2026_12/batch01/` only and creates a separate checksum manifest.
+
+FineWeb2 and FineWeb-Edu report ODC-By 1.0 dataset metadata and contain Common Crawl-derived web material; review the dataset terms, underlying source rights and commercial-use basis. Aya lists Apache-2.0 at dataset level; still review source provenance and privacy. Keep every batch quarantined until rights, data quality, language, and document-level duplicate checks are complete. A file-level SHA-256 comparison catches exact file copies only; it does not replace article-level exact or near-duplicate detection.
+
+The Chinchilla planning reference remains approximately **20.2 billion tokens for a 1B-parameter model** under the paper's compute-optimal assumptions. It is a token target, not a raw-GB target and not a guarantee that any particular dataset mix will reach the desired quality. Use measured token counts and compute budget to decide the training horizon.
+
