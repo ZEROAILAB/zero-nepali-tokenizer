@@ -288,7 +288,58 @@ Building language technology for Nepali and other underrepresented languages.
 https://github.com/ZEROAILAB
 
 
-## Corpus Expansion Strategy\n\nRead the [ZERO Corpus Expansion Plan](CORPUS_EXPANSION_PLAN_2026-12.md) for the 1B-model token target, new-source research, 35 GB additive intake plan, dataset rights gates, non-destructive acquisition workflow, tokenizer evaluation, and bilingual investor tasting prompts. This document is a plan; candidate sources are not automatically approved for training.\n\n## ZERO Corpus Research Atlas
+## Visual Research Atlas
+
+Original tokenizer and corpus research diagrams. These describe proposed architecture, source governance, evaluation, and investor-demo design; they do not claim that the planned datasets have been downloaded or that training benchmarks have been passed.
+
+<table>
+<tr>
+<td width="50%">
+<a href="assets/diagrams/01-corpus-pipeline.svg"><img src="assets/diagrams/01-corpus-pipeline.svg" alt="ZERO corpus pipeline" width="100%"/></a>
+<strong>01 · Corpus pipeline</strong>
+</td>
+<td width="50%">
+<a href="assets/diagrams/02-knowledge-sector-map.svg"><img src="assets/diagrams/02-knowledge-sector-map.svg" alt="Knowledge sector map" width="100%"/></a>
+<strong>02 · Knowledge sector map</strong>
+</td>
+</tr>
+<tr>
+<td>
+<a href="assets/diagrams/03-language-bridge.svg"><img src="assets/diagrams/03-language-bridge.svg" alt="Multilingual language bridge" width="100%"/></a>
+<strong>03 · Nepali, Romanized Nepali, English and Indic language bridge</strong>
+</td>
+<td>
+<a href="assets/diagrams/04-two-training-tracks.svg"><img src="assets/diagrams/04-two-training-tracks.svg" alt="Two training tracks" width="100%"/></a>
+<strong>04 · Pretraining and assistant-behavior tracks</strong>
+</td>
+</tr>
+<tr>
+<td>
+<a href="assets/diagrams/05-quality-and-rights-gates.svg"><img src="assets/diagrams/05-quality-and-rights-gates.svg" alt="Data quality and rights gates" width="100%"/></a>
+<strong>05 · Quality and rights gates</strong>
+</td>
+<td>
+<a href="assets/diagrams/05-tokenizer-evaluation-matrix.svg"><img src="assets/diagrams/05-tokenizer-evaluation-matrix.svg" alt="Tokenizer evaluation matrix" width="100%"/></a>
+<strong>06 · Tokenizer evaluation matrix</strong>
+</td>
+</tr>
+<tr>
+<td>
+<a href="assets/diagrams/06-investor-tasting-benchmark.svg"><img src="assets/diagrams/06-investor-tasting-benchmark.svg" alt="Investor tasting benchmark" width="100%"/></a>
+<strong>07 · Investor tasting benchmark</strong>
+</td>
+<td>
+<a href="assets/diagrams/01-zero-corpus-architecture.svg"><img src="assets/diagrams/01-zero-corpus-architecture.svg" alt="ZERO corpus architecture" width="100%"/></a>
+<strong>08 · Corpus architecture overview</strong>
+</td>
+</tr>
+</table>
+
+## Corpus Expansion Strategy
+
+Read the [ZERO Corpus Expansion Plan](CORPUS_EXPANSION_PLAN_2026-12.md) for the 1B-model token target, new-source research, 35 GB additive intake plan, dataset rights gates, non-destructive acquisition workflow, tokenizer evaluation, and bilingual investor tasting prompts. This document is a plan; candidate sources are not automatically approved for training.
+
+## ZERO Corpus Research Atlas
 
 Original tokenizer and corpus research diagrams:
 
