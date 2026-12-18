@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#101715"/>
+<text x="100" y="100" fill="#ecf2ed" font-family="Inter,Arial" font-size="42" font-weight="700">ZERO · CORPUS ARCHITECTURE</text>
+<text x="100" y="145" fill="#9eafa8" font-family="Inter,Arial" font-size="22">From source discovery to reproducible, training-ready tokens</text>
+<g font-family="Inter,Arial">
+<rect x="100" y="240" width="300" height="420" rx="24" fill="#1b2924" stroke="#77d7c2"/><text x="135" y="295" fill="#77d7c2" font-size="23" font-weight="700">01 / DISCOVER</text><text x="135" y="365" fill="#ecf2ed" font-size="24">Nepali + Indic</text><text x="135" y="410" fill="#ecf2ed" font-size="24">English + science</text><text x="135" y="455" fill="#ecf2ed" font-size="24">Education + code</text><text x="135" y="570" fill="#9eafa8" font-size="18">Source · version · rights</text>
+<rect x="470" y="240" width="300" height="420" rx="24" fill="#1b2924" stroke="#e6bd79"/><text x="505" y="295" fill="#e6bd79" font-size="23" font-weight="700">02 / QUARANTINE</text><text x="505" y="365" fill="#ecf2ed" font-size="24">Immutable raw copy</text><text x="505" y="410" fill="#ecf2ed" font-size="24">SHA-256 checks</text><text x="505" y="455" fill="#ecf2ed" font-size="24">UTF-8 + NFC</text><text x="505" y="570" fill="#9eafa8" font-size="18">No overwrites / redownloads</text>
+<rect x="840" y="240" width="300" height="420" rx="24" fill="#1b2924" stroke="#77d7c2"/><text x="875" y="295" fill="#77d7c2" font-size="23" font-weight="700">03 / CURATE</text><text x="875" y="365" fill="#ecf2ed" font-size="24">Language detection</text><text x="875" y="410" fill="#ecf2ed" font-size="24">Deduplication</text><text x="875" y="455" fill="#ecf2ed" font-size="24">Quality + safety</text><text x="875" y="570" fill="#9eafa8" font-size="18">Rights review before use</text>
+<rect x="1210" y="240" width="300" height="420" rx="24" fill="#20352e" stroke="#77d7c2" stroke-width="2"/><text x="1245" y="295" fill="#77d7c2" font-size="23" font-weight="700">04 / MEASURE</text><text x="1245" y="365" fill="#ecf2ed" font-size="24">ZERO token count</text><text x="1245" y="410" fill="#ecf2ed" font-size="24">Language balance</text><text x="1245" y="455" fill="#ecf2ed" font-size="24">Versioned manifest</text><text x="1245" y="570" fill="#b8d0c5" font-size="18">Approved data only</text>
+</g>
+<g stroke="#77d7c2" stroke-width="4" fill="none"><path d="M405 450H460"/><path d="M775 450H830"/><path d="M1145 450H1200"/></g>
+<text x="100" y="790" fill="#8fa29a" font-family="Inter,Arial" font-size="18">RESEARCH BLUEPRINT · NOT A CLAIM THAT THE PIPELINE IS ALREADY COMPLETE</text>
+</svg>
