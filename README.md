@@ -335,6 +335,12 @@ Original tokenizer and corpus research diagrams. These describe proposed archite
 </tr>
 </table>
 
+## Batch 01 Download Package
+
+The first pinned acquisition batch is documented in [BATCH01_DOWNLOAD_GUIDE.md](BATCH01_DOWNLOAD_GUIDE.md). It includes a dry-run-first downloader at [scripts/download_expansion_batch01.py](scripts/download_expansion_batch01.py). The downloader writes only into `data/raw/expansion_2026_12/batch01/` and does not modify existing corpus files.
+
+**Batch 01 is not downloaded or approved for training yet.** Run the local inventory first, review the guide and rights notes, then explicitly pass `--download` to start the transfer.
+
 ## Corpus Expansion Strategy
 
 Read the [ZERO Corpus Expansion Plan](CORPUS_EXPANSION_PLAN_2026-12.md) for the 1B-model token target, new-source research, 35 GB additive intake plan, dataset rights gates, non-destructive acquisition workflow, tokenizer evaluation, and bilingual investor tasting prompts. This document is a plan; candidate sources are not automatically approved for training.
