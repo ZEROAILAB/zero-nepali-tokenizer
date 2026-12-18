@@ -48,7 +48,7 @@ Every source begins as `REVIEW_REQUIRED`. Verify the exact dataset revision, lic
 
 | Domain | Raw intake planning target |
 |---|---:|
-| Nepali general, educational, encyclopedic and reference text | 12 GB |
+| Nepali general, educational, encyclopedic and reference text | 15 GB |
 | Nepali public-sector material (laws, policies, notices, statistics) | 5 GB |
 | Nepali literature and long-form text with cleared rights | 3 GB |
 | Licensed/permission-cleared Nepali news | 3 GB |
